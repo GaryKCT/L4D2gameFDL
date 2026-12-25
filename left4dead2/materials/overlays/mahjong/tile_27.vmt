@@ -1,7 +1,0 @@
-"UnlitGeneric"
-{
-	"$basetexture" "overlays/mahjong/tile_27"
-	"$translucent" 1
-	"$ignorez" 1
-	"$nofog" 1
-}
